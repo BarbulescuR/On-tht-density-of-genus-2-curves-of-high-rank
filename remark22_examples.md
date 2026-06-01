@@ -4,7 +4,6 @@ This file lists one LMFDB genus-2 curve for each choice of `h(x)=h_3 x^3+h_2 x^2
 
 For every row the model is `C: y^2 + h(x)y = f(x)`, the completed-square sextic is `g(x)=4 f(x)+h(x)^2`, and `c = coeff_{x^6}(g)=4a_6+h_3^2` is a nonzero square.
 
-The CSV/JSON files include the LMFDB curve page URL, LMFDB data URL, API query URL, coefficient arrays, and source-file consistency checks.
 
 | h0 | h1 | h2 | h3 | h(x) | LMFDB label | f(x) | c | sqrt(c) |
 |---:|---:|---:|---:|---|---|---|---:|---:|
